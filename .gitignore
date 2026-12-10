@@ -1,0 +1,7 @@
+# Arquivos compilados do Java
+*.class
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store

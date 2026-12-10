@@ -1,31 +1,21 @@
-# Simulador de Oxirredução — o que mudou (apague este arquivo antes do commit)
+MIT License
 
-## Arquivos deste zip
+Copyright (c) 2025 Laura Radünz Pedro, Julia Miranda Lima and Emanuella Bedim Zaniolo
 
-| Arquivo | O que é |
-|---|---|
-| `README.md` | Novo (o repositório não tinha README). Explica para que serve, como usar, como rodar e como o código está organizado. |
-| `docs/simulacao.png` | Print de uma simulação de zinco e cobre. Gerei rodando o próprio programa, sem mudar nada no código. |
-| `LICENSE` | **Substitui** a GPL-3 pela MIT, com o nome das três autoras. |
-| `.gitignore` | Novo. Impede que os arquivos `.class` gerados pelo `javac` entrem no repositório. |
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-O `SimuladorSwing.java` não mudou.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-## Antes de commitar
-
-- **Avise a Julia e a Emanuella** sobre a troca de licença. Elas são coautoras, então o certo é que concordem.
-- Se o seu `.java` local for diferente do que está no GitHub, rode o programa e tire um print novo para o `docs/simulacao.png`.
-
-## Sugestão de melhoria (não mexi)
-
-A equação global não é balanceada quando as cargas são diferentes. Com zinco e prata, por exemplo, aparece `Zn(s) + Ag+(aq) -> Zn2+(aq) + Ag(s)`, e o correto é `Zn(s) + 2 Ag+(aq) -> Zn2+(aq) + 2 Ag(s)`. Com zinco e cobre (o caso do print) as cargas são iguais e a equação sai certa. Como é um simulador para aula, vale corrigir; posso fazer isso quando você quiser.
-
-## Comandos
-
-Extraia o zip, copie tudo para dentro da pasta do projeto (substituindo o `LICENSE`) e apague este arquivo. Depois:
-
-```bash
-git add -A
-git commit -m "docs: README com print da simulação, licença MIT e .gitignore"
-git push
-```
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
